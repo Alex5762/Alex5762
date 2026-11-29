@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+<title id="t">Joseph Alexsander — full-stack developer</title>
+<desc id="d">Hero dark com grade técnica, varredura dourada no nome, subtítulo datilografado e indicadores pulsantes.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050505"/><stop offset="1" stop-color="#111111"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#262626" stroke-width="1"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="goldSweep" x1="-1" y1="0" x2="0" y2="0">
+    <stop offset="0" stop-color="#8a6d00"/><stop offset=".45" stop-color="#FFD23F"/><stop offset=".65" stop-color="#fff3b0"/><stop offset="1" stop-color="#8a6d00"/>
+    <animate attributeName="x1" values="-1;2" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="0;3" dur="5s" repeatCount="indefinite"/>
+  </linearGradient>
+  <clipPath id="typeClip"><rect x="56" y="252" width="0" height="30"><animate attributeName="width" values="0;0;560" keyTimes="0;.15;1" dur="3.2s" fill="freeze"/></rect></clipPath>
+</defs>
+<rect width="1200" height="400" fill="url(#bg)" rx="18"/>
+<rect x="18" y="18" width="1164" height="364" rx="12" fill="url(#grid)" opacity=".38"/>
+<path d="M70 0V400M1130 0V400" stroke="#FFD23F" stroke-opacity=".08"/>
+<g font-family="monospace"><text x="58" y="52" font-size="12" fill="#FFD23F" letter-spacing="3">ARGUS // PROFILE NODE</text>
+<text x="58" y="74" font-size="10" fill="#777">ESTUDANTE DE ADS · 3º SEMESTRE · RECIFE/BR</text></g>
+<g transform="translate(1000 40)" font-family="monospace" font-size="10" fill="#888">
+<text x="130" y="12" text-anchor="end">STATUS<tspan fill="#FFD23F"> ●</tspan></text>
+<text x="130" y="30" text-anchor="end" fill="#FFD23F">OPEN TO WORK</text></g>
+<g filter="url(#glow)"><circle cx="990" cy="36" r="5" fill="#FFD23F"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle></g>
+<g font-family="Arial, sans-serif"><text x="58" y="160" font-size="64" font-weight="800" letter-spacing="6" fill="#F5F5F5">JOSEPH</text>
+<text x="58" y="228" font-size="64" font-weight="800" letter-spacing="6" fill="url(#goldSweep)">ALEXSANDER</text></g>
+<g clip-path="url(#typeClip)"><text x="58" y="274" font-family="monospace" font-size="16" fill="#A3A3A3" letter-spacing="2">DESENVOLVEDOR FULL-STACK EM FORMAÇÃO</text></g>
+<rect x="620" y="260" width="9" height="18" fill="#FFD23F"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.45;.5;1" dur="1s" repeatCount="indefinite"/><animate attributeName="x" values="58;58;620" keyTimes="0;.15;1" dur="3.2s" fill="freeze"/></rect>
+<g font-family="monospace" font-size="11" letter-spacing="1">
+<g opacity="0"><animate attributeName="opacity" values="0;1" begin="3.4s" dur=".4s" fill="freeze"/><rect x="58" y="308" width="118" height="30" rx="15" fill="none" stroke="#333"/><text x="117" y="327" fill="#FFD23F" text-anchor="middle">WEB ▸ ASTRO</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" begin="3.7s" dur=".4s" fill="freeze"/><rect x="190" y="308" width="130" height="30" rx="15" fill="none" stroke="#333"/><text x="255" y="327" fill="#FFD23F" text-anchor="middle">APIs ▸ PHP/TS</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" begin="4s" dur=".4s" fill="freeze"/><rect x="334" y="308" width="132" height="30" rx="15" fill="none" stroke="#333"/><text x="400" y="327" fill="#FFD23F" text-anchor="middle">DADOS ▸ PYTHON</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" begin="4.3s" dur=".4s" fill="freeze"/><rect x="480" y="308" width="150" height="30" rx="15" fill="none" stroke="#333"/><text x="555" y="327" fill="#FFD23F" text-anchor="middle">SEGURANÇA ▸ RBAC</text></g>
+</g>
+<text x="1142" y="327" font-family="monospace" font-size="10" fill="#555" text-anchor="end">BUILD → TEST → VALIDATE → REFINE</text>
+<path d="M28 372H1172" stroke="#FFD23F" stroke-width="2" opacity=".45"><animate attributeName="opacity" values=".15;.55;.15" dur="4s" repeatCount="indefinite"/></path>
+</svg>

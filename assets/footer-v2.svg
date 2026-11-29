@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-labelledby="t d">
+<title id="t">Rodapé</title>
+<desc id="d">Rodapé dark com linha dourada e assinatura.</desc>
+<defs>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FFD23F" stop-opacity="0"/><stop offset=".5" stop-color="#FFD23F"/><stop offset="1" stop-color="#FFD23F" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="110" rx="14" fill="#090909" stroke="#292929"/>
+<rect x="60" y="30" width="0" height="2" fill="url(#fade)"><animate attributeName="width" values="0;1080" dur="1.6s" fill="freeze"/></rect>
+<g font-family="monospace" font-size="13" letter-spacing="3" text-anchor="middle">
+<text x="600" y="68" fill="#F5F5F5"><tspan fill="#FFD23F">BUILD</tspan><tspan fill="#555">  →  </tspan><tspan fill="#FFD23F">TEST</tspan><tspan fill="#555">  →  </tspan><tspan fill="#FFD23F">REFINE</tspan><tspan fill="#555">  →  </tspan><tspan fill="#FFD23F">SHIP</tspan><animate attributeName="opacity" values=".2;1" dur="1.2s" begin=".6s" fill="freeze"/></text>
+</g>
+<text x="600" y="92" font-family="monospace" font-size="10" fill="#555" letter-spacing="2" text-anchor="middle">JOSEPH ALEXSANDER · SOFTWARE / WEB / DATA</text>
+</svg>

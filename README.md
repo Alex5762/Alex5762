@@ -26,7 +26,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas** (3º semestre) construin
 
 | Projeto | Stack | O que demonstra | Status |
 | --- | --- | --- | --- |
-| [**Bravura Militar**](https://github.com/Alex5762/bravura-militar-app) | Next.js 14 · TypeScript · Tailwind · Supabase | SaaS de concursos militares: engine de questões/simulados, caderno de erros, flashcards, TAF, RLS no Postgres | ![top language](https://img.shields.io/github/languages/top/Alex5762/bravura-militar-app?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/bravura-militar-app?style=flat-square&color=3fb950) |
+| [**Bravura Militar**](https://github.com/Alex5762/bravura-militar-app) · [🌐 DEMO](https://bravura-militar-app.vercel.app) | Next.js 14 · TypeScript · Tailwind · Supabase | SaaS de concursos militares: engine de questões/simulados, caderno de erros, flashcards, TAF, RLS no Postgres | [![live](https://img.shields.io/website?style=flat-square&up_color=3fb950&down_color=cf222e&url=https://bravura-militar-app.vercel.app)](https://bravura-militar-app.vercel.app) ![top language](https://img.shields.io/github/languages/top/Alex5762/bravura-militar-app?style=flat-square&color=FFD23F) |
 | [**Academia Alunos CRUD**](https://github.com/Alex5762/academia-alunos-crud) | PHP · MySQL · PDO | Auth + RBAC, CSRF, auditoria append-only SHA-256, rate limit, CI em MySQL e MariaDB | ![top language](https://img.shields.io/github/languages/top/Alex5762/academia-alunos-crud?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/academia-alunos-crud?style=flat-square&color=3fb950) |
 | [**Análise de Dados — 2ª Guerra**](https://github.com/Alex5762/meu-tcc) | Python · pandas · scikit-learn | ETL de 178 mil registros (dataset THOR), outliers via IQR, regressão logística | ![top language](https://img.shields.io/github/languages/top/Alex5762/meu-tcc?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/meu-tcc?style=flat-square&color=3fb950) |
 | [**Escola Vaga-Lume**](https://github.com/Alex5762/Escola-vaga-lume-) | Astro | Site institucional leve, responsivo e otimizado para SEO — prova pública da base SCK Spark | ![top language](https://img.shields.io/github/languages/top/Alex5762/Escola-vaga-lume-?style=flat-square&color=FFD23F) |
@@ -36,7 +36,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas** (3º semestre) construin
 
 <br/>
 
-Plataforma SaaS de preparação para concursos militares e de segurança pública (ESA, EsPCEx, EEAr, PM, CBM):
+Plataforma SaaS de preparação para concursos militares e de segurança pública (ESA, EsPCEx, EEAr, PM, CBM) — **em produção**: [bravura-militar-app.vercel.app](https://bravura-militar-app.vercel.app):
 
 - **Next.js 14 App Router + TypeScript + Tailwind**, autenticação e banco em **Supabase**.
 - **29 tabelas** com **Row Level Security**; 18 migrations numeradas, sendo metade dedicada a hardening de policies, `security definer` e RPCs fechadas para cliente.

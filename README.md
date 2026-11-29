@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="#-projetos-em-destaque">📦 PROJETOS</a> ·
+  <a href="#-engenharia-privada">🔒 PRIVADOS</a> ·
   <a href="#-stack">🛠️ STACK</a> ·
   <a href="#-como-eu-trabalho">⚙️ PROCESSO</a> ·
   <a href="#-contato">📫 CONTATO</a>
@@ -17,35 +18,45 @@
 
 ## 👋 Sobre
 
-Estudante de **Análise e Desenvolvimento de Sistemas** (3º semestre) construindo sistemas web completos — do modelagem de banco ao deploy com CI. Meu foco não é só fazer funcionar: cada projeto público aqui passa por **construir → testar → validar → refinar → documentar**, com segurança levada a sério desde o primeiro commit.
+Estudante de **Análise e Desenvolvimento de Sistemas** (3º semestre) construindo sistemas web completos — da modelagem de banco ao deploy com CI. Meu foco não é só fazer funcionar: cada projeto passa por **construir → testar → validar → refinar → documentar**, com segurança levada a sério desde o primeiro commit.
 
-Hoje aprofundando em **TypeScript, React/Next.js, Tailwind e Prisma** para levar o mesmo padrão dos meus projetos em PHP para o ecossistema JavaScript.
+É assim no **Bravura Militar**, meu SaaS de preparação para concursos militares em Next.js + TypeScript + Supabase, e nos produtos que construo para clientes por trás dos panos.
 
 ## 📦 Projetos em destaque
 
 | Projeto | Stack | O que demonstra | Status |
 | --- | --- | --- | --- |
-| [**Academia Alunos CRUD**](https://github.com/Alex5762/academia-alunos-crud) | PHP · MySQL · PDO | Auth + RBAC, CSRF, auditoria append-only SHA-256, rate limit | ![top language](https://img.shields.io/github/languages/top/Alex5762/academia-alunos-crud?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/academia-alunos-crud?style=flat-square&color=3fb950) |
-| [**Análise de Dados — 2ª Guerra**](https://github.com/Alex5762/meu-tcc) | Python · pandas · scikit-learn | ETL de 178 mil registros (THOR), outliers via IQR, regressão logística | ![top language](https://img.shields.io/github/languages/top/Alex5762/meu-tcc?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/meu-tcc?style=flat-square&color=3fb950) |
-| [**Análise de Dados IBGE**](https://github.com/Alex5762/trabalho-de-analise-de-dados-em-python) | Python · Jupyter · Colab | Indicadores do IBGE (setores G, I e Q) com pandas e matplotlib | ![top language](https://img.shields.io/github/languages/top/Alex5762/trabalho-de-analise-de-dados-em-python?style=flat-square&color=FFD23F) |
-| [**Login 3D Animado**](https://github.com/Alex5762/Pagina-de-login-3D-animado) | TypeScript · CSS | Microinterações, responsividade e acabamento de interface | ![top language](https://img.shields.io/github/languages/top/Alex5762/Pagina-de-login-3D-animado?style=flat-square&color=FFD23F) |
-| [**Escola Vaga-Lume**](https://github.com/Alex5762/Escola-vaga-lume-) | Astro | Site institucional leve, responsivo e otimizado para SEO | ![top language](https://img.shields.io/github/languages/top/Alex5762/Escola-vaga-lume-?style=flat-square&color=FFD23F) |
-
-> Trabalhos comerciais para clientes permanecem privados por contrato — arquitetura e decisões técnicas posso apresentar em entrevista.
+| [**Bravura Militar**](https://github.com/Alex5762/bravura-militar-app) | Next.js 14 · TypeScript · Tailwind · Supabase | SaaS de concursos militares: engine de questões/simulados, caderno de erros, flashcards, TAF, RLS no Postgres | ![top language](https://img.shields.io/github/languages/top/Alex5762/bravura-militar-app?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/bravura-militar-app?style=flat-square&color=3fb950) |
+| [**Academia Alunos CRUD**](https://github.com/Alex5762/academia-alunos-crud) | PHP · MySQL · PDO | Auth + RBAC, CSRF, auditoria append-only SHA-256, rate limit, CI em MySQL e MariaDB | ![top language](https://img.shields.io/github/languages/top/Alex5762/academia-alunos-crud?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/academia-alunos-crud?style=flat-square&color=3fb950) |
+| [**Análise de Dados — 2ª Guerra**](https://github.com/Alex5762/meu-tcc) | Python · pandas · scikit-learn | ETL de 178 mil registros (dataset THOR), outliers via IQR, regressão logística | ![top language](https://img.shields.io/github/languages/top/Alex5762/meu-tcc?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/meu-tcc?style=flat-square&color=3fb950) |
+| [**Escola Vaga-Lume**](https://github.com/Alex5762/Escola-vaga-lume-) | Astro | Site institucional leve, responsivo e otimizado para SEO — prova pública da base SCK Spark | ![top language](https://img.shields.io/github/languages/top/Alex5762/Escola-vaga-lume-?style=flat-square&color=FFD23F) |
 
 <details>
-<summary><b>🔍 Aprofundar: Academia Alunos CRUD</b> — o projeto mais completo em back-end</summary>
+<summary><b>🔍 Aprofundar: Bravura Militar</b> — produto próprio, stack moderna</summary>
 
 <br/>
 
-Sistema de gestão de academia com foco em **segurança aplicada de verdade**, não só teoria:
+Plataforma SaaS de preparação para concursos militares e de segurança pública (ESA, EsPCEx, EEAr, PM, CBM):
 
-- **Autenticação**: sessões protegidas, token CSRF, expiração e revogação persistente por versão da conta — sessões antigas não voltam a funcionar após troca de senha.
-- **Autorização (RBAC)**: perfis Administrador, Gestor e Operador verificados no servidor, primeiro acesso com troca obrigatória de senha.
-- **Auditoria append-only** com encadeamento SHA-256 protegido por triggers — impossível alterar histórico sem romper a cadeia.
-- **Rate limit persistente** por e-mail + origem, com tentativas armazenadas como hash (sem expor dado sensível).
-- **Migrations numeradas e versionadas** + CI no GitHub Actions validando sintaxe, RBAC, migrations e integridade transacional em **MySQL 8.0 e MariaDB 10.11**.
-- CRUD de alunos, catálogo de planos com snapshots contratados e matrículas com cálculo temporal e detecção de sobreposição.
+- **Next.js 14 App Router + TypeScript + Tailwind**, autenticação e banco em **Supabase**.
+- **29 tabelas** com **Row Level Security**; 18 migrations numeradas, sendo metade dedicada a hardening de policies, `security definer` e RPCs fechadas para cliente.
+- Domínios: trilhas por edital, questões e simulados com engine própria, caderno de erros com evidência de aprendizagem append-only, flashcards, redação com IA, Centro TAF com contrato canônico, planos e assinatura.
+- Desenvolvimento por blocos com **governança e validações documentadas** (`ARCHITECTURE.md`, `GOVERNANCA.md`, `docs/VALIDACOES/`).
+
+</details>
+
+<details>
+<summary><b>🔍 Aprofundar: Academia Alunos CRUD</b> — back-end com segurança aplicada</summary>
+
+<br/>
+
+Sistema de gestão de academia com foco em **segurança de verdade**, não só teoria:
+
+- **Autenticação**: sessões protegidas, token CSRF, expiração e revogação persistente por versão da conta.
+- **Autorização (RBAC)**: perfis Administrador, Gestor e Operador verificados no servidor; primeiro acesso com troca obrigatória de senha.
+- **Auditoria append-only** com encadeamento SHA-256 protegido por triggers — impossível alterar o histórico sem romper a cadeia.
+- **Rate limit persistente** com tentativas armazenadas como hash (sem expor dado sensível).
+- **Migrations numeradas** + CI no GitHub Actions validando sintaxe, RBAC, migrations e integridade transacional em **MySQL 8.0 e MariaDB 10.11**.
 
 </details>
 
@@ -54,15 +65,22 @@ Sistema de gestão de academia com foco em **segurança aplicada de verdade**, n
 
 <br/>
 
-Pipeline completo de ciência de dados sobre o dataset oficial **THOR** (Theater History of Operations Reports, 178 mil+ missões aéreas da WWII):
+Pipeline completo de ciência de dados sobre o dataset oficial **THOR** (178 mil+ missões aéreas da WWII):
 
 1. **ETL**: extração, limpeza, tradução de colunas e normalização de datas.
 2. **Anomalias**: detecção e remoção de outliers via intervalo interquartil (IQR).
-3. **AED**: estatística descritiva, agrupamentos e consultas SQL embarcadas (`pandasql`).
+3. **AED**: estatística descritiva, agrupamentos e SQL embarcado (`pandasql`).
 4. **Visualização**: evolução temporal e recortes por setor/região em matplotlib.
-5. **Machine Learning**: regressão logística (scikit-learn) prevendo a origem das operações aéreas — 100% offline, sem dependência de serviços externos.
+5. **Machine Learning**: regressão logística (scikit-learn) prevendo origem das operações — 100% offline.
 
 </details>
+
+## 🔒 Engenharia privada
+
+Trabalhos comerciais em desenvolvimento sob contrato ou vantagem competitiva própria. Código fechado, mas as decisões técnicas estão abertas para conversa em entrevista:
+
+- **Argus Black** — SaaS multi-tenant de atendimento por WhatsApp + CRM + IA (Next.js/TypeScript/Firebase). 1.400+ commits; CI com lint, typecheck, build, SAST, auditoria de Firestore Rules/App Check/ReCAPTCHA e smoke autenticado — **10 workflows de qualidade e segurança**.
+- **Fábrica SCK Spark** — infraestrutura reutilizável para sites profissionais em **Astro**: fundação compartilhada, gerador isolado por cliente e QA técnico + visual governado. **1.500+ commits, 7 workflows de CI**. A regra da casa: reutilizar infraestrutura sem reutilizar identidade — cada site nasce com direção própria, nada de visual genérico. O resultado visível é o [Escola Vaga-Lume](https://github.com/Alex5762/Escola-vaga-lume-): Astro entrega desempenho excelente sem cara de template.
 
 ## 🛠️ Stack
 
@@ -71,7 +89,7 @@ Pipeline completo de ciência de dados sobre o dataset oficial **THOR** (Theater
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,php,postgres,mysql,html,css,js,ts,astro,git,githubactions" alt="Python, PHP, PostgreSQL, MySQL, HTML, CSS, JS, TS, Astro, Git e GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,postgres,mysql,php,python,astro,js,html,css,git,githubactions" alt="Next.js, React, TypeScript, Tailwind, PostgreSQL, MySQL, PHP, Python, Astro, JavaScript, HTML, CSS, Git e GitHub Actions" />
 </p>
 
 ## ⚙️ Como eu trabalho

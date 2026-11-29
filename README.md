@@ -1,103 +1,123 @@
 <p align="center">
-  <img src="./assets/argus-hero.svg" width="100%" alt="Joseph Alexsander — perfil técnico" />
+  <img src="./assets/hero-v2.svg" width="100%" alt="Joseph Alexsander — Desenvolvedor Full-stack" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Alex5762"><img src="https://img.shields.io/badge/GITHUB-090909?style=for-the-badge&logo=github&logoColor=FFD23F" alt="GitHub" /></a>
-  <a href="mailto:josephkrescher@gmail.com"><img src="https://img.shields.io/badge/EMAIL-090909?style=for-the-badge&logo=gmail&logoColor=FFD23F" alt="Email" /></a>
-  <a href="https://www.instagram.com/sck_alex77"><img src="https://img.shields.io/badge/INSTAGRAM-090909?style=for-the-badge&logo=instagram&logoColor=FFD23F" alt="Instagram" /></a>
-</p>
-
-## SYSTEM PROFILE
-
-<p align="center"><img src="./assets/system-panel.svg" width="100%" alt="Painel de status do perfil" /></p>
-
-> Estudante de **Análise e Desenvolvimento de Sistemas**, construindo projetos na interseção entre **software, web, dados e Inteligência Artificial**.
-
-Não uso o GitHub apenas como vitrine. Ele funciona como registro do processo: **construir → testar → validar → refinar → documentar**.
-
-## CURRENT OPERATIONS
-
-```text
-[01] WEB DEVELOPMENT
-     Interfaces responsivas · sites leves · Astro · HTML · CSS · JavaScript
-
-[02] ARTIFICIAL INTELLIGENCE
-     IA generativa · automação · experimentação · aplicações práticas
-
-[03] DATA & DATABASES
-     Python · Pandas · PostgreSQL · análise de dados · Jupyter
-
-[04] SOFTWARE ENGINEERING
-     Programação · organização de projetos · versionamento · documentação
-
-[05] PRODUCT BUILDING
-     Transformar ideias em sistemas e experiências que possam ser testados no mundo real
-```
-
-## PROJECT INTELLIGENCE
-
-| PROJECT | STATUS | SCOPE |
-| --- | --- | --- |
-| **ARGUS BLACK** | `PRIVATE / CORE` | Software, automação e Inteligência Artificial |
-| **SCK ASSISTANT** | `PRIVATE / LAB` | Assistência digital e produtividade |
-| **SITES BASE PROFISSIONAIS** | `PRIVATE / ACTIVE` | Desenvolvimento de experiências web comerciais |
-| **CENTRAL DE CONTEÚDO** | `PRIVATE / ACTIVE` | Organização e gerenciamento de fluxos de conteúdo |
-
-> Projetos privados permanecem descritos apenas em nível conceitual. Arquitetura, estratégias e diferenciais internos não fazem parte desta vitrine.
-
-### PROJECT RESULT // SITE BASE
-
-<p align="center"><img src="./assets/project-result.svg" width="100%" alt="Resultado de projeto construído com o Site Base Profissionais" /></p>
-
-Um exemplo prático do objetivo do **Sites Base Profissionais**: transformar uma base reutilizável em uma experiência comercial funcional, passando por **construção, teste e validação** em um fluxo curto.
-
-> **15 minutos.** Um site construído, testado e validado — do primeiro passo ao resultado funcional.
-
-## STACK // CORE
-
-<p align="center"><img src="https://skillicons.dev/icons?i=python,c,postgresql,html,css,js,astro,git,github,vscode" alt="Python, C, PostgreSQL, HTML, CSS, JavaScript, Astro, Git, GitHub e VS Code" /></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PANDAS-090909?style=for-the-badge&logo=pandas&logoColor=FFD23F" alt="Pandas" />
-  <img src="https://img.shields.io/badge/JUPYTER-090909?style=for-the-badge&logo=jupyter&logoColor=FFD23F" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/GENERATIVE_AI-090909?style=for-the-badge&logo=openai&logoColor=FFD23F" alt="IA Generativa" />
-</p>
-
-## GITHUB ACTIVITY
-
-<p align="center">
-  <img src="./assets/activity-panel.svg" width="100%" alt="Matriz visual de atividade do GitHub" />
+  <img src="./assets/status-bar.svg" width="100%" alt="Aberto a oportunidades de estágio" />
 </p>
 
 <p align="center">
-  <sub>LIVE CONTRIBUTIONS · CODE · PROJECTS · EXPERIMENTATION</sub><br/>
-  <a href="https://github.com/Alex5762">VIEW PROFILE ACTIVITY →</a>
+  <a href="#-projetos-em-destaque">📦 PROJETOS</a> ·
+  <a href="#-engenharia-privada">🔒 PRIVADOS</a> ·
+  <a href="#-stack">🛠️ STACK</a> ·
+  <a href="#-como-eu-trabalho">⚙️ PROCESSO</a> ·
+  <a href="#-contato">📫 CONTATO</a>
 </p>
 
-## LEARNING LOG
+---
 
-```text
-01  Desenvolvimento de software
-02  Desenvolvimento web
-03  Python e análise de dados
-04  PostgreSQL e bancos de dados
-05  Inteligência Artificial
-06  Arquitetura e organização de projetos
-07  Automação e produtos digitais
-```
+## 👋 Sobre
 
-## PRINCIPLE
+Estudante de **Análise e Desenvolvimento de Sistemas** (3º semestre) construindo sistemas web completos — da modelagem de banco ao deploy com CI. Meu foco não é só fazer funcionar: cada projeto passa por **construir → testar → validar → refinar → documentar**, com segurança levada a sério desde o primeiro commit.
 
-```text
-BUILD       → transformar ideia em algo executável
-TEST        → descobrir o que funciona na prática
-REFINE      → remover complexidade e corrigir falhas
-DOCUMENT    → deixar o conhecimento reutilizável
-```
+É assim no **Bravura Militar**, meu SaaS de preparação para concursos militares em Next.js + TypeScript + Supabase, e nos produtos que construo para clientes por trás dos panos.
 
-<p align="center"><strong>BUILD → TEST → REFINE</strong><br/><sub>JOSEPH ALEXSANDER · SOFTWARE / WEB / AI / DATA</sub></p>
+## 📦 Projetos em destaque
+
+| Projeto | Stack | O que demonstra | Status |
+| --- | --- | --- | --- |
+| [**Bravura Militar**](https://github.com/Alex5762/bravura-militar-app) · [🌐 DEMO](https://bravura-militar-app.vercel.app) | Next.js 14 · TypeScript · Tailwind · Supabase | SaaS de concursos militares: engine de questões/simulados, caderno de erros, flashcards, TAF, RLS no Postgres | [![live](https://img.shields.io/website?style=flat-square&up_color=3fb950&down_color=cf222e&url=https://bravura-militar-app.vercel.app)](https://bravura-militar-app.vercel.app) ![top language](https://img.shields.io/github/languages/top/Alex5762/bravura-militar-app?style=flat-square&color=FFD23F) |
+| [**Academia Alunos CRUD**](https://github.com/Alex5762/academia-alunos-crud) | PHP · MySQL · PDO | Auth + RBAC, CSRF, auditoria append-only SHA-256, rate limit, CI em MySQL e MariaDB | ![top language](https://img.shields.io/github/languages/top/Alex5762/academia-alunos-crud?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/academia-alunos-crud?style=flat-square&color=3fb950) |
+| [**Análise de Dados — 2ª Guerra**](https://github.com/Alex5762/analise-dados-sgm) | Python · pandas · scikit-learn | ETL de 178 mil registros (dataset THOR), outliers via IQR, regressão logística | ![top language](https://img.shields.io/github/languages/top/Alex5762/analise-dados-sgm?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/analise-dados-sgm?style=flat-square&color=3fb950) |
+| [**Escola Vaga-Lume**](https://github.com/Alex5762/escola-vaga-lume) | Astro | Site institucional leve, responsivo e otimizado para SEO — prova pública da base SCK Spark | ![top language](https://img.shields.io/github/languages/top/Alex5762/escola-vaga-lume?style=flat-square&color=FFD23F) |
+
+<details>
+<summary><b>🔍 Aprofundar: Bravura Militar</b> — produto próprio, stack moderna</summary>
+
+<br/>
+
+Plataforma SaaS de preparação para concursos militares e de segurança pública (ESA, EsPCEx, EEAr, PM, CBM) — **em produção**: [bravura-militar-app.vercel.app](https://bravura-militar-app.vercel.app):
+
+- **Next.js 14 App Router + TypeScript + Tailwind**, autenticação e banco em **Supabase**.
+- **29 tabelas** com **Row Level Security**; 18 migrations numeradas, sendo metade dedicada a hardening de policies, `security definer` e RPCs fechadas para cliente.
+- Domínios: trilhas por edital, questões e simulados com engine própria, caderno de erros com evidência de aprendizagem append-only, flashcards, redação com IA, Centro TAF com contrato canônico, planos e assinatura.
+- Desenvolvimento por blocos com **governança e validações documentadas** (`ARCHITECTURE.md`, `GOVERNANCA.md`, `docs/VALIDACOES/`).
+
+</details>
+
+<details>
+<summary><b>🔍 Aprofundar: Academia Alunos CRUD</b> — back-end com segurança aplicada</summary>
+
+<br/>
+
+Sistema de gestão de academia com foco em **segurança de verdade**, não só teoria:
+
+- **Autenticação**: sessões protegidas, token CSRF, expiração e revogação persistente por versão da conta.
+- **Autorização (RBAC)**: perfis Administrador, Gestor e Operador verificados no servidor; primeiro acesso com troca obrigatória de senha.
+- **Auditoria append-only** com encadeamento SHA-256 protegido por triggers — impossível alterar o histórico sem romper a cadeia.
+- **Rate limit persistente** com tentativas armazenadas como hash (sem expor dado sensível).
+- **Migrations numeradas** + CI no GitHub Actions validando sintaxe, RBAC, migrations e integridade transacional em **MySQL 8.0 e MariaDB 10.11**.
+
+</details>
+
+<details>
+<summary><b>🔍 Aprofundar: Análise de Dados — 2ª Guerra (TCC)</b> — o lado dados/ciência</summary>
+
+<br/>
+
+Pipeline completo de ciência de dados sobre o dataset oficial **THOR** (178 mil+ missões aéreas da WWII):
+
+1. **ETL**: extração, limpeza, tradução de colunas e normalização de datas.
+2. **Anomalias**: detecção e remoção de outliers via intervalo interquartil (IQR).
+3. **AED**: estatística descritiva, agrupamentos e SQL embarcado (`pandasql`).
+4. **Visualização**: evolução temporal e recortes por setor/região em matplotlib.
+5. **Machine Learning**: regressão logística (scikit-learn) prevendo origem das operações — 100% offline.
+
+</details>
+
+## 🔒 Engenharia privada
+
+Trabalhos comerciais em desenvolvimento sob contrato ou vantagem competitiva própria. Código fechado, mas as decisões técnicas estão abertas para conversa em entrevista:
+
+- **Argus Black** — SaaS multi-tenant de atendimento por WhatsApp + CRM + IA (Next.js/TypeScript/Firebase). 1.400+ commits; CI com lint, typecheck, build, SAST, auditoria de Firestore Rules/App Check/ReCAPTCHA e smoke autenticado — **10 workflows de qualidade e segurança**.
+- **Fábrica SCK Spark** — infraestrutura reutilizável para sites profissionais em **Astro**: fundação compartilhada, gerador isolado por cliente e QA técnico + visual governado. **1.500+ commits, 7 workflows de CI**. A regra da casa: reutilizar infraestrutura sem reutilizar identidade — cada site nasce com direção própria, nada de visual genérico. O resultado visível é o [Escola Vaga-Lume](https://github.com/Alex5762/escola-vaga-lume): Astro entrega desempenho excelente sem cara de template.
+
+## 🛠️ Stack
 
 <p align="center">
-  <img src="./assets/argus-footer.svg" width="100%" alt="Rodapé técnico do perfil" />
+  <img src="./assets/stack-panel.svg" width="100%" alt="Barras de proficiência por tecnologia" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,postgres,mysql,php,python,astro,js,html,css,git,githubactions" alt="Next.js, React, TypeScript, Tailwind, PostgreSQL, MySQL, PHP, Python, Astro, JavaScript, HTML, CSS, Git e GitHub Actions" />
+</p>
+
+## ⚙️ Como eu trabalho
+
+<p align="center">
+  <img src="./assets/pipeline-v2.svg" width="100%" alt="Pipeline: construir, testar, validar, refinar, documentar" />
+</p>
+
+Gosto de deixar cada projeto pronto para outra pessoa entender e dar continuidade: README com contexto e decisões técnicas, migrations organizadas com runbook, testes automatizados e integração contínua rodando no GitHub Actions antes de qualquer merge.
+
+## 📊 Atividade
+
+<p align="center">
+  <img src="./assets/activity-graph-v2.svg" width="100%" alt="Gráfico de atividade das últimas semanas" />
+</p>
+
+## 🎓 Formação
+
+- **Análise e Desenvolvimento de Sistemas** — 3º semestre em andamento
+- Autoestudo contínuo de arquitetura, segurança de aplicações e ecossistema TypeScript
+
+## 📫 Contato
+
+<p align="center">
+  <a href="mailto:josephkrescher@gmail.com"><img src="https://img.shields.io/badge/EMAIL-josephkrescher@gmail.com-090909?style=for-the-badge&logo=gmail&logoColor=FFD23F" alt="Email" /></a>
+  <a href="https://github.com/Alex5762?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-ver_todos_os_projetos-090909?style=for-the-badge&logo=github&logoColor=FFD23F" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/footer-v2.svg" width="100%" alt="BUILD → TEST → REFINE → SHIP" />
 </p>

@@ -154,6 +154,12 @@ Organizo as tecnologias por contexto de uso, em vez de atribuir percentuais de d
 
 Uso essas ferramentas para apoiar estudos, pesquisa, desenvolvimento, automação e experimentação de soluções. Também exploro integração de IA em aplicações, sempre avaliando o papel da ferramenta no problema.
 
+## 🧪 Exploração e experimentação
+
+Tenho curiosidade em conhecer tecnologias novas e entender como elas podem resolver problemas reais. Gosto de experimentar ferramentas, comparar abordagens e conectar diferentes serviços — especialmente na criação de **agentes de IA**, automações e fluxos que integram modelos, APIs e aplicações.
+
+Mais do que testar novidades por testar, procuro entender como cada peça funciona, quais limites apresenta e como integrá-la de forma útil, segura e sustentável em um produto.
+
 ## ⚙️ Como eu trabalho
 
 <p align="center">

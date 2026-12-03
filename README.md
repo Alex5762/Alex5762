@@ -92,11 +92,15 @@ Organizo as tecnologias por contexto de uso, em vez de atribuir percentuais de d
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,astro,html,css,tailwind" alt="Next.js, React, TypeScript, JavaScript, Astro, HTML, CSS e Tailwind CSS" />
 </p>
 
-### Back-end e bancos de dados
+### Back-end, bancos de dados e serviços
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,python,postgres,mysql,supabase" alt="PHP, Python, PostgreSQL, MySQL e Supabase" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,php,python,postgres,mysql,sqlite,firebase,supabase,redis,docker" alt="Node.js, NestJS, PHP, Python, PostgreSQL, MySQL, SQLite, Firebase, Supabase, Redis e Docker" />
 </p>
+
+**Também utilizados em projetos e ambientes específicos:** Firestore · Firebase Storage · PostgreSQL · MySQL · MariaDB · SQLite · Redis · MinIO · Supabase.
+
+**Infraestrutura e integração:** Docker Compose · Cloudflare tooling (Wrangler) · Neon e pgvector em contexto de integração e validação do projeto RAG.
 
 ### Dados e análise
 
@@ -106,13 +110,15 @@ Organizo as tecnologias por contexto de uso, em vez de atribuir percentuais de d
 
 **Bibliotecas e práticas:** pandas · scikit-learn · matplotlib · SQL · ETL · análise exploratória de dados.
 
-### Ferramentas e engenharia
+### Ferramentas de desenvolvimento
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode" alt="Git, GitHub, GitHub Actions e Visual Studio Code" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,cursor,androidstudio" alt="Git, GitHub, GitHub Actions, VS Code, Cursor e Android Studio" />
 </p>
 
-**Práticas:** Git Flow e revisão por PR · testes automatizados · CI · migrations · documentação técnica · segurança de aplicações.
+**Editores e IDEs:** Visual Studio Code · Cursor · Android Studio.
+
+**Engenharia:** Git · GitHub · GitHub Actions · Docker · testes automatizados · CI · migrations · documentação técnica · segurança de aplicações.
 
 ### Inteligência Artificial
 
@@ -122,7 +128,11 @@ Organizo as tecnologias por contexto de uso, em vez de atribuir percentuais de d
   <img src="https://img.shields.io/badge/IA_Generativa-Claude-111111?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
 </p>
 
-Uso ferramentas e modelos de IA para apoiar estudos, pesquisa, desenvolvimento, automação e experimentação de soluções. Também exploro integração de IA em aplicações, sempre avaliando o papel da ferramenta no problema.
+**Assistentes de desenvolvimento:** OpenAI Codex · Claude Code · Google Antigravity.
+
+**Plataformas e modelos explorados:** ChatGPT / OpenAI · Google Gemini · Groq · Qwen.
+
+Uso essas ferramentas para apoiar estudos, pesquisa, desenvolvimento, automação e experimentação de soluções. Também exploro integração de IA em aplicações, sempre avaliando o papel da ferramenta no problema.
 
 ## ⚙️ Como eu trabalho
 

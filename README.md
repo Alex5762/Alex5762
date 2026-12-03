@@ -79,7 +79,7 @@ Pipeline completo de ciência de dados sobre o dataset oficial **THOR** (178 mil
 
 Trabalhos comerciais em desenvolvimento sob contrato ou vantagem competitiva própria. Código fechado, mas as decisões técnicas estão abertas para conversa em entrevista:
 
-- **Argus Black** — SaaS multi-tenant de atendimento por WhatsApp + CRM + IA (Next.js/TypeScript/Firebase). 1.400+ commits; CI com lint, typecheck, build, SAST, auditoria de Firestore Rules/App Check/ReCAPTCHA e smoke autenticado — **10 workflows de qualidade e segurança**.
+- **Argus Black** — SaaS multi-tenant de atendimento por WhatsApp + CRM + IA (Next.js/TypeScript/Firebase). Integrações e operação incluem Sentry para observabilidade e Mercado Pago para pagamentos. 1.400+ commits; CI com lint, typecheck, build, SAST, auditoria de Firestore Rules/App Check/ReCAPTCHA e smoke autenticado — **10 workflows de qualidade e segurança**.
 - **Fábrica SCK Spark** — infraestrutura reutilizável para sites profissionais em **Astro**: fundação compartilhada, gerador isolado por cliente e QA técnico + visual governado. **1.500+ commits, 7 workflows de CI**. A regra da casa: reutilizar infraestrutura sem reutilizar identidade — cada site nasce com direção própria, nada de visual genérico. O resultado visível é o [Escola Vaga-Lume](https://github.com/Alex5762/escola-vaga-lume).
 
 ## 🛠️ Tecnologias
@@ -100,7 +100,21 @@ Organizo as tecnologias por contexto de uso, em vez de atribuir percentuais de d
 
 **Também utilizados em projetos e ambientes específicos:** Firestore · Firebase Storage · PostgreSQL · MySQL · MariaDB · SQLite · Redis · MinIO · Supabase.
 
-**Infraestrutura e integração:** Docker Compose · Cloudflare tooling (Wrangler) · Neon e pgvector em contexto de integração e validação do projeto RAG.
+### Infraestrutura, deploy e observabilidade
+
+**Cloudflare:** Wrangler e integração com o ecossistema Cloudflare no Sites Base Profissionais.
+
+**Vercel:** deploy do Bravura Militar e uso de previews/validações de implantação nos fluxos de desenvolvimento.
+
+**Sentry:** dependência de monitoramento/observabilidade no Argus Black.
+
+**Outros serviços:** Docker Compose · Neon · pgvector · MinIO.
+
+### Pagamentos
+
+**Mercado Pago:** integração presente no Argus Black.
+
+**Stripe:** previsto no planejamento do Digital Product Platform; ainda não deve ser apresentado como integração implementada.
 
 ### Dados e análise
 

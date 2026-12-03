@@ -19,7 +19,7 @@
 
 ## 👋 Sobre
 
-Estudante de **Análise e Desenvolvimento de Sistemas** (3º semestre) construindo sistemas web completos — da modelagem de banco ao deploy com CI. Meu foco não é só fazer funcionar: cada projeto passa por **construir → testar → validar → refinar → documentar**, com segurança levada a sério desde o primeiro commit.
+Estudante de **Análise e Desenvolvimento de Sistemas**, com o 3º semestre concluído, construindo sistemas web completos — da modelagem de banco ao deploy com CI. Meu foco não é só fazer funcionar: cada projeto passa por **construir → testar → validar → refinar → documentar**, com segurança levada a sério desde o primeiro commit.
 
 É assim no **Bravura Militar**, meu SaaS de preparação para concursos militares em Next.js + TypeScript + Supabase, e nos produtos que construo para clientes por trás dos panos.
 
@@ -171,7 +171,7 @@ Gosto de deixar cada projeto pronto para outra pessoa entender e dar continuidad
 
 ## 🎓 Formação
 
-- **Análise e Desenvolvimento de Sistemas** — 3º semestre em andamento
+- **Análise e Desenvolvimento de Sistemas** — 3º semestre concluído
 - Autoestudo contínuo de arquitetura, segurança de aplicações e ecossistema TypeScript
 
 ## 📫 Contato

@@ -10,6 +10,7 @@
   <a href="#-projetos-em-destaque">📦 PROJETOS</a> ·
   <a href="#-engenharia-privada">🔒 PRIVADOS</a> ·
   <a href="#-tecnologias">🛠️ TECNOLOGIAS</a> ·
+  <a href="#-exploração-e-experimentação">🧪 EXPLORAÇÃO</a> ·
   <a href="#-como-eu-trabalho">⚙️ PROCESSO</a> ·
   <a href="#-contato">📫 CONTATO</a>
 </p>

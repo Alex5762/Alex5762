@@ -101,47 +101,17 @@ Organizo as tecnologias por contexto de uso, em vez de atribuir percentuais de d
 
 **Serviços e tecnologias complementares:** Firestore · Firebase Storage · MariaDB · MinIO.
 
-### Infraestrutura, deploy e observabilidade
+### Infraestrutura, dados e qualidade
 
 **Cloudflare:** Wrangler e integração com o ecossistema Cloudflare no Sites Base Profissionais.
 
 **Vercel:** deploy do Bravura Militar e uso de previews/validações de implantação nos fluxos de desenvolvimento.
 
-**Sentry:** dependência de monitoramento/observabilidade no Argus Black.
+**Bancos e serviços:** PostgreSQL · MySQL · SQLite · Firebase · Supabase · Neon · pgvector · Redis · MinIO · MariaDB.
 
-**Outros serviços:** Docker Compose · Neon · pgvector · MinIO.
+**Engenharia:** Git · GitHub · GitHub Actions · Docker Compose · testes automatizados · CI · migrations · documentação técnica · segurança de aplicações.
 
-### Pagamentos
-
-**Mercado Pago:** integração presente no Argus Black.
-
-**Stripe:** tecnologia em exploração/planejamento no contexto do Digital Product Platform; não apresentada como integração implementada.
-
-### Dados e análise
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,jupyter" alt="Python e Jupyter" />
-</p>
-
-**Bibliotecas e práticas:** pandas · scikit-learn · matplotlib · SQL · ETL · análise exploratória de dados.
-
-### Ferramentas de desenvolvimento
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,cursor,androidstudio" alt="Git, GitHub, GitHub Actions, VS Code, Cursor e Android Studio" />
-</p>
-
-**Editores e IDEs:** Visual Studio Code · Cursor · Android Studio.
-
-**Engenharia:** Git · GitHub · GitHub Actions · Docker · testes automatizados · CI · migrations · documentação técnica · segurança de aplicações.
-
-### Criação multimídia e conteúdo
-
-**Higgsfield:** criação e experimentação visual com IA.
-
-**ElevenLabs:** ferramentas de voz, áudio e agentes de IA.
-
-### Inteligência Artificial
+### Inteligência artificial, automação e criação
 
 <p>
   <img src="https://img.shields.io/badge/IA_Generativa-OpenAI-111111?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
@@ -153,7 +123,9 @@ Organizo as tecnologias por contexto de uso, em vez de atribuir percentuais de d
 
 **Plataformas e modelos explorados:** ChatGPT / OpenAI · Google Gemini · Groq · Qwen.
 
-Uso essas ferramentas para apoiar estudos, pesquisa, desenvolvimento, automação e experimentação de soluções. Também exploro integração de IA em aplicações, sempre avaliando o papel da ferramenta no problema.
+**Criação multimídia:** Higgsfield (experimentação visual com IA) · ElevenLabs (voz, áudio e agentes de IA).
+
+Uso essas ferramentas para apoiar estudos, pesquisa, desenvolvimento, automação e experimentação de soluções. Também exploro integração de IA em aplicações, avaliando o papel de cada ferramenta no problema.
 
 ## 🧪 Exploração e experimentação
 
@@ -168,12 +140,6 @@ Mais do que testar novidades por testar, procuro entender como cada peça funcio
 </p>
 
 Gosto de deixar cada projeto pronto para outra pessoa entender e dar continuidade: README com contexto e decisões técnicas, migrations organizadas com runbook, testes automatizados e integração contínua rodando no GitHub Actions antes de qualquer merge.
-
-## 📊 Atividade
-
-<p align="center">
-  <img src="./assets/activity-graph-v2.svg" width="100%" alt="Gráfico de atividade das últimas semanas" />
-</p>
 
 ## 🎓 Formação
 

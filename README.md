@@ -9,7 +9,7 @@
 <p align="center">
   <a href="#-projetos-em-destaque">📦 PROJETOS</a> ·
   <a href="#-engenharia-privada">🔒 PRIVADOS</a> ·
-  <a href="#-stack">🛠️ STACK</a> ·
+  <a href="#-tecnologias">🛠️ TECNOLOGIAS</a> ·
   <a href="#-como-eu-trabalho">⚙️ PROCESSO</a> ·
   <a href="#-contato">📫 CONTATO</a>
 </p>
@@ -80,17 +80,49 @@ Pipeline completo de ciência de dados sobre o dataset oficial **THOR** (178 mil
 Trabalhos comerciais em desenvolvimento sob contrato ou vantagem competitiva própria. Código fechado, mas as decisões técnicas estão abertas para conversa em entrevista:
 
 - **Argus Black** — SaaS multi-tenant de atendimento por WhatsApp + CRM + IA (Next.js/TypeScript/Firebase). 1.400+ commits; CI com lint, typecheck, build, SAST, auditoria de Firestore Rules/App Check/ReCAPTCHA e smoke autenticado — **10 workflows de qualidade e segurança**.
-- **Fábrica SCK Spark** — infraestrutura reutilizável para sites profissionais em **Astro**: fundação compartilhada, gerador isolado por cliente e QA técnico + visual governado. **1.500+ commits, 7 workflows de CI**. A regra da casa: reutilizar infraestrutura sem reutilizar identidade — cada site nasce com direção própria, nada de visual genérico. O resultado visível é o [Escola Vaga-Lume](https://github.com/Alex5762/escola-vaga-lume): Astro entrega desempenho excelente sem cara de template.
+- **Fábrica SCK Spark** — infraestrutura reutilizável para sites profissionais em **Astro**: fundação compartilhada, gerador isolado por cliente e QA técnico + visual governado. **1.500+ commits, 7 workflows de CI**. A regra da casa: reutilizar infraestrutura sem reutilizar identidade — cada site nasce com direção própria, nada de visual genérico. O resultado visível é o [Escola Vaga-Lume](https://github.com/Alex5762/escola-vaga-lume).
 
-## 🛠️ Stack
+## 🛠️ Tecnologias
 
-<p align="center">
-  <img src="./assets/stack-panel.svg" width="100%" alt="Barras de proficiência por tecnologia" />
+Organizo as tecnologias por contexto de uso, em vez de atribuir percentuais de domínio. Os projetos destacados mostram onde cada ferramenta foi aplicada.
+
+### Desenvolvimento web
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,astro,html,css,tailwind" alt="Next.js, React, TypeScript, JavaScript, Astro, HTML, CSS e Tailwind CSS" />
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,postgres,mysql,php,python,astro,js,html,css,git,githubactions" alt="Next.js, React, TypeScript, Tailwind, PostgreSQL, MySQL, PHP, Python, Astro, JavaScript, HTML, CSS, Git e GitHub Actions" />
+### Back-end e bancos de dados
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,python,postgres,mysql,supabase" alt="PHP, Python, PostgreSQL, MySQL e Supabase" />
 </p>
+
+### Dados e análise
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,jupyter" alt="Python e Jupyter" />
+</p>
+
+**Bibliotecas e práticas:** pandas · scikit-learn · matplotlib · SQL · ETL · análise exploratória de dados.
+
+### Ferramentas e engenharia
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode" alt="Git, GitHub, GitHub Actions e Visual Studio Code" />
+</p>
+
+**Práticas:** Git Flow e revisão por PR · testes automatizados · CI · migrations · documentação técnica · segurança de aplicações.
+
+### Inteligência Artificial
+
+<p>
+  <img src="https://img.shields.io/badge/IA_Generativa-OpenAI-111111?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/IA_Generativa-Gemini-111111?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/IA_Generativa-Claude-111111?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
+</p>
+
+Uso ferramentas e modelos de IA para apoiar estudos, pesquisa, desenvolvimento, automação e experimentação de soluções. Também exploro integração de IA em aplicações, sempre avaliando o papel da ferramenta no problema.
 
 ## ⚙️ Como eu trabalho
 

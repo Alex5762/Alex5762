@@ -16,7 +16,7 @@
 <rect x="18" y="18" width="1164" height="364" rx="12" fill="url(#grid)" opacity=".38"/>
 <path d="M70 0V400M1130 0V400" stroke="#FFD23F" stroke-opacity=".08"/>
 <g font-family="monospace"><text x="58" y="52" font-size="12" fill="#FFD23F" letter-spacing="3">JOSEPH // PROFILE NODE</text>
-<text x="58" y="74" font-size="10" fill="#777">ESTUDANTE DE ADS · 3º SEMESTRE · RIO DE JANEIRO/RJ</text></g>
+<text x="58" y="74" font-size="10" fill="#777">ESTUDANTE DE ADS · 3º SEMESTRE CONCLUÍDO · RIO DE JANEIRO/RJ</text></g>
 <g transform="translate(1000 40)" font-family="monospace" font-size="10" fill="#888">
 <text x="130" y="12" text-anchor="end">STATUS<tspan fill="#FFD23F"> ●</tspan></text>
 <text x="130" y="30" text-anchor="end" fill="#FFD23F">OPEN TO WORK</text></g>

@@ -37,7 +37,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas** (3º semestre) construin
 
 <br/>
 
-Plataforma SaaS de preparação para concursos militares e de segurança pública (ESA, EsPCEx, EEAr, PM, CBM) — **em produção**: [bravura-militar-app.vercel.app](https://bravura-militar-app.vercel.app):
+Plataforma SaaS de preparação para concursos militares e de segurança pública (ESA, EsPCEx, EEAr, PM, CBM), com **demo pública**: [bravura-militar-app.vercel.app](https://bravura-militar-app.vercel.app). O produto segue em desenvolvimento; o estado de cada funcionalidade é acompanhado pelo roadmap e pelas validações do repositório.
 
 - **Next.js 14 App Router + TypeScript + Tailwind**, autenticação e banco em **Supabase**.
 - **29 tabelas** com **Row Level Security**; 18 migrations numeradas, sendo metade dedicada a hardening de policies, `security definer` e RPCs fechadas para cliente.
@@ -80,8 +80,8 @@ Pipeline completo de ciência de dados sobre o dataset oficial **THOR** (178 mil
 
 Trabalhos comerciais em desenvolvimento sob contrato ou vantagem competitiva própria. Código fechado, mas as decisões técnicas estão abertas para conversa em entrevista:
 
-- **Argus Black** — SaaS multi-tenant de atendimento por WhatsApp + CRM + IA (Next.js/TypeScript/Firebase). Integrações e operação incluem Sentry para observabilidade e Mercado Pago para pagamentos. 1.400+ commits; CI com lint, typecheck, build, SAST, auditoria de Firestore Rules/App Check/ReCAPTCHA e smoke autenticado — **10 workflows de qualidade e segurança**.
-- **Fábrica SCK Spark** — infraestrutura reutilizável para sites profissionais em **Astro**: fundação compartilhada, gerador isolado por cliente e QA técnico + visual governado. **1.500+ commits, 7 workflows de CI**. A regra da casa: reutilizar infraestrutura sem reutilizar identidade — cada site nasce com direção própria, nada de visual genérico. O resultado visível é o [Escola Vaga-Lume](https://github.com/Alex5762/escola-vaga-lume).
+- **Argus Black** — SaaS multi-tenant de atendimento por WhatsApp + CRM + IA (Next.js/TypeScript/Firebase). O repositório inclui Sentry para observabilidade e o SDK do Mercado Pago. A engenharia inclui lint, typecheck, build, SAST, testes de regras do Firebase, auditorias de configuração e smoke tests.
+- **Fábrica SCK Spark** — infraestrutura reutilizável para sites profissionais: fundação compartilhada, geração isolada por cliente e QA técnico + visual governado. A regra da casa: reutilizar infraestrutura sem reutilizar identidade — cada site nasce com direção própria, nada de visual genérico. Um resultado público é o [Escola Vaga-Lume](https://github.com/Alex5762/escola-vaga-lume), desenvolvido com Astro.
 
 ## 🛠️ Tecnologias
 

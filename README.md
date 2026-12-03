@@ -83,49 +83,35 @@ Trabalhos comerciais em desenvolvimento sob contrato ou vantagem competitiva pr�
 - **Argus Black** — SaaS multi-tenant de atendimento por WhatsApp + CRM + IA (Next.js/TypeScript/Firebase). O projeto usa Next.js, TypeScript e Firebase; seu `package.json` também declara Sentry e o SDK do Mercado Pago. A engenharia inclui lint, typecheck, build, SAST, testes de regras do Firebase, auditorias de configuração e smoke tests.
 - **Fábrica SCK Spark** — infraestrutura reutilizável para sites profissionais: fundação compartilhada, geração isolada por cliente e QA técnico + visual governado. A regra da casa: reutilizar infraestrutura sem reutilizar identidade — cada site nasce com direção própria, nada de visual genérico. A [Escola Vaga-Lume](https://github.com/Alex5762/escola-vaga-lume) é um projeto pessoal de estudos em Astro, HTML, CSS e interfaces; não a apresento como entrega comercial da fábrica.
 
-## 🛠️ Tecnologias
+## 🛠️ Tecnologias e ferramentas
 
-Organizo as tecnologias por contexto de uso, em vez de atribuir percentuais de domínio. Os projetos destacados mostram onde cada ferramenta foi aplicada.
+As tecnologias abaixo estão agrupadas por função. Os projetos em destaque mostram exemplos de aplicação; ferramentas em exploração não representam, necessariamente, experiência de produção.
 
-### Desenvolvimento web
+### Linguagens
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,astro,html,css,tailwind" alt="Next.js, React, TypeScript, JavaScript, Astro, HTML, CSS e Tailwind CSS" />
-</p>
+**TypeScript · JavaScript · PHP · Python · HTML · CSS · SQL**
 
-### Back-end, bancos de dados e serviços
+### Frameworks e desenvolvimento
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,php,python,postgres,mysql,sqlite,firebase,supabase,redis" alt="Node.js, NestJS, PHP, Python, PostgreSQL, MySQL, SQLite, Firebase, Supabase e Redis" />
-</p>
+**Next.js · React · Astro · Node.js · NestJS · Tailwind CSS**
 
-**Serviços e tecnologias complementares:** Firestore · Firebase Storage · MariaDB · MinIO.
+### Back-end, dados e serviços
 
-### Infraestrutura, dados e qualidade
+**PostgreSQL · MySQL · MariaDB · SQLite · Firebase · Supabase · Neon · Redis · MinIO · pgvector**
 
-**Cloudflare:** Wrangler e integração com o ecossistema Cloudflare no Sites Base Profissionais.
+### Infraestrutura e engenharia
 
-**Vercel:** deploy do Bravura Militar e uso de previews/validações de implantação nos fluxos de desenvolvimento.
+**Git · GitHub · GitHub Actions · Docker Compose · Vercel · Cloudflare Wrangler**
 
-**Bancos e serviços:** PostgreSQL · MySQL · SQLite · Firebase · Supabase · Neon · pgvector · Redis · MinIO · MariaDB.
+Práticas: testes automatizados · integração contínua (CI) · migrations · documentação técnica · auditoria · segurança de aplicações.
 
-**Engenharia:** Git · GitHub · GitHub Actions · Docker Compose · testes automatizados · CI · migrations · documentação técnica · segurança de aplicações.
+### IA, automação e criação
 
-### Inteligência artificial, automação e criação
-
-<p>
-  <img src="https://img.shields.io/badge/IA_Generativa-OpenAI-111111?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/IA_Generativa-Gemini-111111?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/IA_Generativa-Claude-111111?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
-</p>
+**Modelos e plataformas:** OpenAI / ChatGPT · Google Gemini · Claude · Groq · Qwen.
 
 **Assistentes de desenvolvimento:** OpenAI Codex · Claude Code · Google Antigravity.
 
-**Plataformas e modelos explorados:** ChatGPT / OpenAI · Google Gemini · Groq · Qwen.
-
 **Criação multimídia:** Higgsfield (experimentação visual com IA) · ElevenLabs (voz, áudio e agentes de IA).
-
-Uso essas ferramentas para apoiar estudos, pesquisa, desenvolvimento, automação e experimentação de soluções. Também exploro integração de IA em aplicações, avaliando o papel de cada ferramenta no problema.
 
 ## 🧪 Exploração e experimentação
 

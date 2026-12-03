@@ -83,35 +83,77 @@ Trabalhos comerciais em desenvolvimento sob contrato ou vantagem competitiva pr�
 - **Argus Black** — SaaS multi-tenant de atendimento por WhatsApp + CRM + IA (Next.js/TypeScript/Firebase). O projeto usa Next.js, TypeScript e Firebase; seu `package.json` também declara Sentry e o SDK do Mercado Pago. A engenharia inclui lint, typecheck, build, SAST, testes de regras do Firebase, auditorias de configuração e smoke tests.
 - **Fábrica SCK Spark** — infraestrutura reutilizável para sites profissionais: fundação compartilhada, geração isolada por cliente e QA técnico + visual governado. A regra da casa: reutilizar infraestrutura sem reutilizar identidade — cada site nasce com direção própria, nada de visual genérico. A [Escola Vaga-Lume](https://github.com/Alex5762/escola-vaga-lume) é um projeto pessoal de estudos em Astro, HTML, CSS e interfaces; não a apresento como entrega comercial da fábrica.
 
-## 🛠️ Tecnologias e ferramentas
+## 🛠️ Tecnologias
 
-As tecnologias abaixo estão agrupadas por função. Os projetos em destaque mostram exemplos de aplicação; ferramentas em exploração não representam, necessariamente, experiência de produção.
+Organizo as tecnologias por contexto de uso, em vez de atribuir percentuais de domínio. Os projetos destacados mostram onde cada ferramenta foi aplicada.
 
-### Linguagens
+### Desenvolvimento web
 
-**TypeScript · JavaScript · PHP · Python · HTML · CSS · SQL**
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,astro,html,css,tailwind" alt="Next.js, React, TypeScript, JavaScript, Astro, HTML, CSS e Tailwind CSS" />
+</p>
 
-### Frameworks e desenvolvimento
+### Back-end, bancos de dados e serviços
 
-**Next.js · React · Astro · Node.js · NestJS · Tailwind CSS**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,php,python,postgres,mysql,sqlite,firebase,supabase,redis" alt="Node.js, NestJS, PHP, Python, PostgreSQL, MySQL, SQLite, Firebase, Supabase e Redis" />
+</p>
 
-### Back-end, dados e serviços
+**Serviços e tecnologias complementares:** Firestore · Firebase Storage · MariaDB · MinIO.
 
-**PostgreSQL · MySQL · MariaDB · SQLite · Firebase · Supabase · Neon · Redis · MinIO · pgvector**
+### Infraestrutura, deploy e observabilidade
 
-### Infraestrutura e engenharia
+**Cloudflare:** Wrangler e integração com o ecossistema Cloudflare no Sites Base Profissionais.
 
-**Git · GitHub · GitHub Actions · Docker Compose · Vercel · Cloudflare Wrangler**
+**Vercel:** deploy do Bravura Militar e uso de previews/validações de implantação nos fluxos de desenvolvimento.
 
-Práticas: testes automatizados · integração contínua (CI) · migrations · documentação técnica · auditoria · segurança de aplicações.
+**Sentry:** dependência de monitoramento/observabilidade no Argus Black.
 
-### IA, automação e criação
+**Outros serviços:** Docker Compose · Neon · pgvector · MinIO.
 
-**Modelos e plataformas:** OpenAI / ChatGPT · Google Gemini · Claude · Groq · Qwen.
+### Pagamentos
+
+**Mercado Pago:** SDK declarado no Argus Black.
+
+**Stripe:** tecnologia em exploração/planejamento no contexto do Digital Product Platform; não apresentada como integração implementada.
+
+### Dados e análise
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,jupyter" alt="Python e Jupyter" />
+</p>
+
+**Bibliotecas e práticas:** pandas · scikit-learn · matplotlib · SQL · ETL · análise exploratória de dados.
+
+### Ferramentas de desenvolvimento
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,cursor,androidstudio" alt="Git, GitHub, GitHub Actions, VS Code, Cursor e Android Studio" />
+</p>
+
+**Editores e IDEs:** Visual Studio Code · Cursor · Android Studio.
+
+**Engenharia:** Git · GitHub · GitHub Actions · Docker · testes automatizados · CI · migrations · documentação técnica · segurança de aplicações.
+
+### Criação multimídia e conteúdo
+
+**Higgsfield:** criação e experimentação visual com IA.
+
+**ElevenLabs:** ferramentas de voz, áudio e agentes de IA.
+
+### Inteligência Artificial
+
+<p>
+  <img src="https://img.shields.io/badge/IA_Generativa-OpenAI-111111?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/IA_Generativa-Gemini-111111?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/IA_Generativa-Claude-111111?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
+</p>
 
 **Assistentes de desenvolvimento:** OpenAI Codex · Claude Code · Google Antigravity.
 
-**Criação multimídia:** Higgsfield (experimentação visual com IA) · ElevenLabs (voz, áudio e agentes de IA).
+**Plataformas e modelos explorados:** ChatGPT / OpenAI · Google Gemini · Groq · Qwen.
+
+Uso essas ferramentas para apoiar estudos, pesquisa, desenvolvimento, automação e experimentação de soluções. Também exploro integração de IA em aplicações, sempre avaliando o papel da ferramenta no problema.
 
 ## 🧪 Exploração e experimentação
 

@@ -6,9 +6,9 @@
 <g filter="url(#g)"><circle cx="34" cy="43" r="6" fill="#3fb950"><animate attributeName="opacity" values="1;.25;1" dur="1.5s" repeatCount="indefinite"/></circle></g>
 <g font-family="monospace" font-size="12" letter-spacing="1.5">
 <text x="52" y="39" fill="#F5F5F5">ABERTO A OPORTUNIDADES</text>
-<text x="52" y="57" fill="#777" font-size="10">ESTÁGIO FULL-STACK · REMOTO OU HÍBRIDO · INÍCIO IMEDIATO</text>
+<text x="52" y="57" fill="#777" font-size="10">ESTÁGIO EM DESENVOLVIMENTO WEB · REMOTO OU HÍBRIDO</text>
 <text x="560" y="39" fill="#FFD23F">ADS · 3º SEMESTRE</text>
-<text x="560" y="57" fill="#777" font-size="10">RESPOSTA EM ATÉ 24H</text>
+<text x="560" y="57" fill="#777" font-size="10">CONTATO PELOS CANAIS ABAIXO</text>
 <text x="966" y="48" fill="#555" text-anchor="end" font-size="10">SINCRONIZANDO...</text>
 <circle cx="972" cy="43" r="4" fill="#FFD23F"><animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/></circle></g>
 </svg>

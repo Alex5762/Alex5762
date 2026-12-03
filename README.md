@@ -134,6 +134,12 @@ Organizo as tecnologias por contexto de uso, em vez de atribuir percentuais de d
 
 **Engenharia:** Git · GitHub · GitHub Actions · Docker · testes automatizados · CI · migrations · documentação técnica · segurança de aplicações.
 
+### Criação multimídia e conteúdo
+
+**Higgsfield:** criação e experimentação visual com IA.
+
+**ElevenLabs:** ferramentas de voz, áudio e agentes de IA.
+
 ### Inteligência Artificial
 
 <p>

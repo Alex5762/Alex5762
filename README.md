@@ -83,35 +83,35 @@ Trabalhos comerciais em desenvolvimento sob contrato ou vantagem competitiva pr�
 - **Argus Black** — SaaS multi-tenant de atendimento por WhatsApp + CRM + IA (Next.js/TypeScript/Firebase). O projeto usa Next.js, TypeScript e Firebase; seu `package.json` também declara Sentry e o SDK do Mercado Pago. A engenharia inclui lint, typecheck, build, SAST, testes de regras do Firebase, auditorias de configuração e smoke tests.
 - **Fábrica SCK Spark** — infraestrutura reutilizável para sites profissionais: fundação compartilhada, geração isolada por cliente e QA técnico + visual governado. A regra da casa: reutilizar infraestrutura sem reutilizar identidade — cada site nasce com direção própria, nada de visual genérico. A [Escola Vaga-Lume](https://github.com/Alex5762/escola-vaga-lume) é um projeto pessoal de estudos em Astro, HTML, CSS e interfaces; não a apresento como entrega comercial da fábrica.
 
-## 🛠️ Tecnologias e ferramentas
+## 🧰 Meu ambiente de desenvolvimento
 
-As tecnologias abaixo estão agrupadas por função. Os projetos em destaque mostram exemplos de aplicação; ferramentas em exploração não representam, necessariamente, experiência de produção.
+As ferramentas aparecem organizadas pelo papel que desempenham no desenvolvimento de uma aplicação — da interface à entrega.
 
-### Linguagens
+### 01. Interfaces e experiência web
 
-**TypeScript · JavaScript · PHP · Python · HTML · CSS · SQL**
+**React · Next.js · Astro · HTML · CSS · JavaScript · TypeScript · Tailwind CSS**
 
-### Frameworks e desenvolvimento
+### 02. Aplicações, APIs e lógica de negócio
 
-**Next.js · React · Astro · Node.js · NestJS · Tailwind CSS**
+**Node.js · NestJS · PHP · Python · TypeScript · JavaScript**
 
-### Back-end, dados e serviços
+### 03. Dados, armazenamento e serviços
 
 **PostgreSQL · MySQL · MariaDB · SQLite · Firebase · Supabase · Neon · Redis · MinIO · pgvector**
 
-### Infraestrutura e engenharia
+### 04. Infraestrutura, entrega e qualidade
 
 **Git · GitHub · GitHub Actions · Docker Compose · Vercel · Cloudflare Wrangler**
 
-Práticas: testes automatizados · integração contínua (CI) · migrations · documentação técnica · auditoria · segurança de aplicações.
+Testes automatizados · CI/CD · migrations · auditoria · segurança de aplicações · documentação técnica.
 
-### IA, automação e criação
+### 05. IA e ferramentas de desenvolvimento
 
-**Modelos e plataformas:** OpenAI / ChatGPT · Google Gemini · Claude · Groq · Qwen.
+**Plataformas e modelos:** OpenAI / ChatGPT · Google Gemini · Claude · Groq · Qwen.
 
-**Assistentes de desenvolvimento:** OpenAI Codex · Claude Code · Google Antigravity.
+**Assistentes de código:** OpenAI Codex · Claude Code · Google Antigravity.
 
-**Criação multimídia:** Higgsfield (experimentação visual com IA) · ElevenLabs (voz, áudio e agentes de IA).
+**Criação multimídia:** Higgsfield · ElevenLabs.
 
 ## 🧪 Exploração e experimentação
 

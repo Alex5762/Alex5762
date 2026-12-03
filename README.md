@@ -40,8 +40,8 @@ Estudante de **Análise e Desenvolvimento de Sistemas** (3º semestre) construin
 Plataforma SaaS de preparação para concursos militares e de segurança pública (ESA, EsPCEx, EEAr, PM, CBM), com **demo pública**: [bravura-militar-app.vercel.app](https://bravura-militar-app.vercel.app). O produto segue em desenvolvimento; o estado de cada funcionalidade é acompanhado pelo roadmap e pelas validações do repositório.
 
 - **Next.js 14 App Router + TypeScript + Tailwind**, autenticação e banco em **Supabase**.
-- **29 tabelas** com **Row Level Security**; 18 migrations numeradas, sendo metade dedicada a hardening de policies, `security definer` e RPCs fechadas para cliente.
-- Domínios: trilhas por edital, questões e simulados com engine própria, caderno de erros com evidência de aprendizagem append-only, flashcards, redação com IA, Centro TAF com contrato canônico, planos e assinatura.
+- **PostgreSQL com Row Level Security (RLS)** e migrations versionadas para evolução do schema e hardening de policies, funções `SECURITY DEFINER` e RPCs.
+- Domínios implementados em diferentes estágios: trilhas por edital, questões e simulados, caderno de erros, flashcards, redação com IA e Centro TAF. O roadmap do repositório diferencia funcionalidades implementadas, validadas e ainda planejadas.
 - Desenvolvimento por blocos com **governança e validações documentadas** (`ARCHITECTURE.md`, `GOVERNANCA.md`, `docs/VALIDACOES/`).
 
 </details>
@@ -96,10 +96,10 @@ Organizo as tecnologias por contexto de uso, em vez de atribuir percentuais de d
 ### Back-end, bancos de dados e serviços
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,php,python,postgres,mysql,sqlite,firebase,supabase,redis,docker" alt="Node.js, NestJS, PHP, Python, PostgreSQL, MySQL, SQLite, Firebase, Supabase, Redis e Docker" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,php,python,postgres,mysql,sqlite,firebase,supabase,redis" alt="Node.js, NestJS, PHP, Python, PostgreSQL, MySQL, SQLite, Firebase, Supabase e Redis" />
 </p>
 
-**Também utilizados em projetos e ambientes específicos:** Firestore · Firebase Storage · PostgreSQL · MySQL · MariaDB · SQLite · Redis · MinIO · Supabase.
+**Serviços e tecnologias complementares:** Firestore · Firebase Storage · MariaDB · MinIO.
 
 ### Infraestrutura, deploy e observabilidade
 
@@ -115,7 +115,7 @@ Organizo as tecnologias por contexto de uso, em vez de atribuir percentuais de d
 
 **Mercado Pago:** integração presente no Argus Black.
 
-**Stripe:** previsto no planejamento do Digital Product Platform; ainda não deve ser apresentado como integração implementada.
+**Stripe:** tecnologia em exploração/planejamento no contexto do Digital Product Platform; não apresentada como integração implementada.
 
 ### Dados e análise
 

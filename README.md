@@ -4,7 +4,7 @@
 
 [![Aberto a oportunidades de estágio](assets/status-bar.svg)](assets/status-bar.svg)
 
-[📦 Projetos](#-projetos-em-destaque) · [🔒 Privados](#-engenharia-privada) · [🛠️ Tecnologias](#️-tecnologias) · [🧪 Exploração](#-exploração-e-experimentação) · [⚙️ Processo](#️-como-eu-trabalho) · [📫 Contato](#-contato)
+[📦 Projetos](#-projetos-em-destaque) · [🛠️ Stack técnica](#️-stack-técnica) · [🔒 Engenharia privada](#-engenharia-privada) · [⚙️ Processo](#️-como-eu-trabalho) · [🎓 Formação](#-formação) · [📫 Contato](#-contato)
 
 </div>
 
@@ -12,110 +12,113 @@
 
 ## 👋 Sobre
 
-Estudante de **Análise e Desenvolvimento de Sistemas**, com o 3º semestre concluído, construindo sistemas web completos — da modelagem de banco ao deploy com CI.
+Sou estudante de **Análise e Desenvolvimento de Sistemas**, com o 3º semestre concluído, e desenvolvo aplicações web e produtos digitais.
 
-Meu foco não é só fazer funcionar: cada projeto passa por **construir → testar → validar → refinar → documentar**, com segurança levada a sério desde o primeiro commit.
+Tenho experiência prática com **TypeScript, Next.js, PHP e bancos de dados relacionais**, além de testes automatizados, CI e segurança de aplicações. Gosto de acompanhar o ciclo completo: entender o problema, modelar a solução, implementar, testar e documentar.
 
-É assim no **Bravura Militar**, meu SaaS de preparação para concursos militares em Next.js + TypeScript + Supabase, e nos produtos que construo para clientes por trás dos panos.
+Meu objetivo é construir software que seja **útil, seguro, testável e fácil de manter** — não apenas fazer uma tela funcionar.
 
 ---
 
 ## 📦 Projetos em destaque
 
-| Projeto | Stack | O que demonstra |
+Estes são os projetos públicos que melhor representam minha experiência atual:
+
+| Projeto | Tecnologias | O que demonstra |
 | --- | --- | --- |
-| [**Bravura Militar**](https://github.com/Alex5762/bravura-militar-app) · [🌐 Demo](https://bravura-militar-app.vercel.app) | Next.js 14 · TypeScript · Tailwind · Supabase | SaaS de concursos militares: engine de questões/simulados, caderno de erros, flashcards, TAF e RLS no Postgres |
-| [**Academia Alunos CRUD**](https://github.com/Alex5762/academia-alunos-crud) | PHP · MySQL · PDO | Auth + RBAC, CSRF, auditoria append-only SHA-256, rate limit e CI em MySQL e MariaDB |
-| [**Análise de Dados — 2ª Guerra**](https://github.com/Alex5762/analise-dados-sgm) | Python · pandas · scikit-learn | ETL de 178 mil registros (dataset THOR), outliers via IQR e regressão logística |
-| [**Escola Vaga-Lume**](https://github.com/Alex5762/escola-vaga-lume) | Astro · HTML · CSS | Site institucional fictício, projeto pessoal de estudos em interfaces, responsividade e acessibilidade |
+| [**Bravura Militar**](https://github.com/Alex5762/bravura-militar-app) · [Demo](https://bravura-militar-app.vercel.app) | Next.js · TypeScript · Supabase · PostgreSQL | Desenvolvimento de produto SaaS, modelagem de dados, RLS, migrations e validação de funcionalidades |
+| [**FitControl — Academia Alunos CRUD**](https://github.com/Alex5762/academia-alunos-crud) | PHP · PDO · MySQL · MariaDB | Back-end, autenticação, RBAC, CSRF, auditoria com evidência de adulteração e CI |
+| [**Análise de Dados — 2ª Guerra**](https://github.com/Alex5762/analise-dados-sgm) | Python · pandas · scikit-learn | ETL, análise exploratória, tratamento de outliers e aplicação de machine learning |
+
+### Detalhes dos projetos
 
 <details>
-<summary><b>🔍 Bravura Militar — produto próprio, stack moderna</b></summary>
+<summary><b>Bravura Militar — produto SaaS em desenvolvimento</b></summary>
 
 <br>
 
-Plataforma SaaS de preparação para concursos militares e de segurança pública (ESA, EsPCEx, EEAr, PM, CBM), com **demo pública**: [bravura-militar-app.vercel.app](https://bravura-militar-app.vercel.app).
+Plataforma de preparação para concursos militares e de segurança pública. O projeto reúne módulos de estudo e acompanhamento, com funcionalidades em diferentes estágios de implementação e validação.
 
-O produto segue em desenvolvimento; o estado de cada funcionalidade é acompanhado pelo roadmap e pelas validações do repositório.
+- **Aplicação:** Next.js 14 (App Router), TypeScript e Tailwind CSS.
+- **Dados e autenticação:** Supabase e PostgreSQL, com migrations versionadas e Row Level Security (RLS).
+- **Engenharia:** organização por domínios, documentação de arquitetura, testes e validações registradas no repositório.
+- **Produto:** questões e simulados, caderno de erros, flashcards e módulos complementares. O roadmap separa o que está implementado, validado e planejado.
 
-- **Next.js 14 (App Router) + TypeScript + Tailwind**, com autenticação e banco em **Supabase**.
-- **PostgreSQL com Row Level Security (RLS)** e migrations versionadas para evolução do schema e hardening de policies, funções \`SECURITY DEFINER\` e RPCs.
-- Domínios em diferentes estágios: trilhas por edital, questões e simulados, caderno de erros, flashcards, redação com IA e Centro TAF. O roadmap diferencia o que está implementado, validado e planejado.
-- Desenvolvimento por blocos, com **governança e validações documentadas** (\`ARCHITECTURE.md\`, \`GOVERNANCA.md\`, \`docs/VALIDACOES/\`).
+[Repositório](https://github.com/Alex5762/bravura-militar-app) · [Demo pública](https://bravura-militar-app.vercel.app)
 
 </details>
 
 <details>
-<summary><b>🔍 Academia Alunos CRUD — back-end com segurança aplicada</b></summary>
+<summary><b>FitControl — gestão de academia com segurança aplicada</b></summary>
 
 <br>
 
-Sistema de gestão de academia com foco em **segurança de verdade**, não só teoria:
+Sistema de gestão desenvolvido com PHP e banco de dados relacional. O trabalho prioriza controles que vão além do CRUD básico:
 
-- **Autenticação:** sessões protegidas, token CSRF, expiração e revogação persistente por versão da conta.
-- **Autorização (RBAC):** perfis Administrador, Gestor e Operador verificados no servidor, com troca obrigatória de senha no primeiro acesso.
-- **Auditoria append-only** com encadeamento SHA-256 protegido por triggers: não dá para alterar o histórico sem romper a cadeia.
-- **Rate limit persistente**, com tentativas armazenadas como hash (sem expor dado sensível).
-- **Migrations numeradas** e CI no GitHub Actions validando sintaxe, RBAC, migrations e integridade transacional em **MySQL 8.0 e MariaDB 10.11**.
+- Autenticação por sessão e proteção CSRF.
+- Autorização baseada em papéis (RBAC), com verificações no servidor.
+- Auditoria append-only com encadeamento SHA-256, permitindo detectar alterações no histórico.
+- Rate limit persistente e migrations versionadas.
+- CI no GitHub Actions com verificações em **MySQL 8.0 e MariaDB 10.11**.
+
+[Repositório](https://github.com/Alex5762/academia-alunos-crud)
 
 </details>
 
 <details>
-<summary><b>🔍 Análise de Dados — 2ª Guerra (TCC) — o lado dados</b></summary>
+<summary><b>Análise de Dados — 2ª Guerra</b></summary>
 
 <br>
 
-Pipeline completo de ciência de dados sobre o dataset oficial **THOR** (178 mil+ missões aéreas da Segunda Guerra):
+Projeto acadêmico usando o dataset THOR, com mais de 178 mil registros de missões aéreas da Segunda Guerra Mundial.
 
-1. **ETL:** extração, limpeza, tradução de colunas e normalização de datas.
-2. **Anomalias:** detecção e remoção de outliers via intervalo interquartil (IQR).
-3. **AED:** estatística descritiva, agrupamentos e SQL embarcado (\`pandasql\`).
-4. **Visualização:** evolução temporal e recortes por setor/região em matplotlib.
-5. **Machine Learning:** regressão logística (scikit-learn) prevendo a origem das operações, 100% offline.
+1. ETL: extração, limpeza e normalização dos dados.
+2. Análise exploratória e estatística descritiva.
+3. Identificação de outliers usando o intervalo interquartil (IQR).
+4. Visualização de dados e consultas com Python.
+5. Experimento de machine learning com regressão logística e scikit-learn.
+
+[Repositório](https://github.com/Alex5762/analise-dados-sgm)
 
 </details>
+
+**Projeto complementar:** [Escola Vaga-Lume](https://github.com/Alex5762/escola-vaga-lume) — site institucional fictício desenvolvido para praticar Astro, HTML, CSS, responsividade e acessibilidade.
+
+---
+
+## 🛠️ Stack técnica
+
+Organizo as tecnologias pelo uso em projetos, para deixar claro o que já apliquei e em qual contexto.
+
+| Área | Tecnologias | Aplicação |
+| --- | --- | --- |
+| **Front-end** | TypeScript · Next.js · React · Tailwind CSS · Astro | Bravura Militar · Argus Black · projetos de interfaces |
+| **Back-end e bancos** | PHP · PDO · Supabase · PostgreSQL · MySQL · MariaDB · Firebase | FitControl · Bravura Militar · Argus Black |
+| **Qualidade e segurança** | Git · GitHub Actions · Vitest · testes automatizados · migrations · RLS · RBAC · CSRF · SAST | Testes, controles de acesso e pipelines de validação |
+| **Dados** | Python · pandas · NumPy · scikit-learn · Matplotlib · Jupyter | Projeto de análise de dados |
+| **Deploy e ambiente** | Vercel · Docker Compose · Cloudflare Wrangler | Publicação e configuração de aplicações |
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,php,postgres,mysql,supabase,firebase,python,githubactions,vercel,docker,astro" alt="Tecnologias utilizadas nos projetos" />
+</p>
+
+### IA e ferramentas de trabalho
+
+- **IA em produtos:** experiência com integração de modelos e recursos assistidos por IA em produtos próprios, incluindo Argus Black e módulos em evolução no Bravura Militar.
+- **Assistentes de desenvolvimento:** Claude Code · OpenAI Codex · Google Antigravity.
+
+**Em aprofundamento:** Playwright · NestJS · arquitetura e operação de serviços.
 
 ---
 
 ## 🔒 Engenharia privada
 
-Trabalhos comerciais, sob contrato ou com vantagem competitiva própria. O código é fechado, mas as decisões técnicas estão abertas para conversa em entrevista.
+Também desenvolvo projetos cujo código não pode ser público. Eles complementam os repositórios acima e mostram aplicações em contextos mais próximos de produto e operação.
 
-- **Argus Black** — SaaS multi-tenant de atendimento por WhatsApp + CRM + IA (Next.js · TypeScript · Firebase). O \`package.json\` também declara Sentry e o SDK do Mercado Pago. A engenharia inclui lint, typecheck, build, SAST, testes de regras do Firebase, auditorias de configuração e smoke tests.
-- **Fábrica SCK Spark** — infraestrutura reutilizável para sites profissionais: fundação compartilhada, geração isolada por cliente e QA técnico + visual governado. A regra da casa: reutilizar infraestrutura sem reutilizar identidade. Cada site nasce com direção própria, nada de visual genérico.
+- **Argus Black** — SaaS multi-tenant de atendimento via WhatsApp, CRM e automações com IA. Trabalho com Next.js, TypeScript, Firebase, integrações, observabilidade e validações automatizadas.
+- **Fábrica SCK Spark** — plataforma interna para criação de sites profissionais. A proposta é reutilizar infraestrutura e processos sem repetir a identidade visual de cada cliente, com geração isolada e etapas de QA técnico e visual.
 
-> A [Escola Vaga-Lume](https://github.com/Alex5762/escola-vaga-lume) é um projeto pessoal de estudos em Astro, HTML, CSS e interfaces. Não a apresento como entrega comercial da fábrica.
-
----
-
-## 🛠️ Tecnologias
-
-> Organizado por **onde a tecnologia foi aplicada**, não por percentual de domínio.
-
-| Frente | Stack | Onde aparece |
-| --- | --- | --- |
-| **Front-end** | Next.js · React · TypeScript · Tailwind · Astro · HTML/CSS | Bravura Militar · Escola Vaga-Lume |
-| **Back-end e bancos** | Supabase · PostgreSQL (RLS) · PHP · MySQL/MariaDB · Firebase | Bravura Militar · Academia CRUD · Argus Black |
-| **Dados** | Python · pandas · scikit-learn · matplotlib · Jupyter | Análise de Dados — 2ª Guerra |
-| **Qualidade** | GitHub Actions · testes automatizados · SAST · migrations versionadas | Academia CRUD · Argus Black |
-| **Deploy e infra** | Vercel · Cloudflare (Wrangler) · Docker Compose | Bravura Militar · Sites Base Profissionais |
-| **Serviços** | Mercado Pago · Sentry | Argus Black |
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,astro,supabase,postgres,php,mysql,firebase,python,jupyter,githubactions,vercel,docker" alt="Stack principal" />
-</p>
-
-**🧪 Em exploração:** NestJS · Redis · MinIO · Neon · pgvector · Stripe *(planejado, ainda não implementado)*
-
-**🤖 IA no meu fluxo:** Claude Code · OpenAI Codex · Google Antigravity · ElevenLabs · Higgsfield
-
----
-
-## 🧪 Exploração e experimentação
-
-Tenho curiosidade em conhecer tecnologias novas e entender como elas podem resolver problemas reais. Gosto de experimentar ferramentas, comparar abordagens e conectar serviços, especialmente na criação de **agentes de IA**, automações e fluxos que integram modelos, APIs e aplicações.
-
-Mais do que testar novidade por testar, procuro entender como cada peça funciona, quais limites ela tem e como integrá-la de forma útil, segura e sustentável em um produto.
+O código é privado, mas posso apresentar as decisões de arquitetura, os desafios e as soluções adotadas em uma conversa técnica.
 
 ---
 
@@ -123,18 +126,19 @@ Mais do que testar novidade por testar, procuro entender como cada peça funcion
 
 [![Pipeline: construir, testar, validar, refinar, documentar](assets/pipeline-v2.svg)](assets/pipeline-v2.svg)
 
-Gosto de deixar cada projeto pronto para outra pessoa entender e dar continuidade:
+Procuro deixar cada projeto compreensível e seguro para quem precisar dar continuidade:
 
-- **README** com contexto e decisões técnicas
-- **Migrations** organizadas, com runbook
-- **Testes automatizados** e **CI no GitHub Actions** rodando antes de qualquer merge
+- **Estrutura e documentação:** contexto, arquitetura, decisões e instruções de execução.
+- **Qualidade:** testes automatizados, análise estática e verificações de build.
+- **Entrega:** mudanças organizadas em branches e pull requests, com CI antes da integração.
+- **Manutenção:** migrations versionadas, diagnósticos e registro das validações.
 
 ---
 
 ## 🎓 Formação
 
-- **Análise e Desenvolvimento de Sistemas** — 3º semestre concluído
-- Autoestudo contínuo de arquitetura, segurança de aplicações e ecossistema TypeScript
+- **Análise e Desenvolvimento de Sistemas** — 3º semestre concluído.
+- Estudos contínuos em arquitetura de software, segurança de aplicações e ecossistema TypeScript.
 
 ---
 

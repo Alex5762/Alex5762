@@ -25,15 +25,17 @@ Estudante de **Análise e Desenvolvimento de Sistemas**, com o 3º semestre conc
 
 ## 📦 Projetos em destaque
 
+Todos os projetos apresentados nesta seção permanecem **em desenvolvimento**. Demos públicas, pipelines e funcionalidades já implementadas representam o estado atual do trabalho, não uma declaração de produto finalizado.
+
 | Projeto | Stack | O que demonstra | Status |
 | --- | --- | --- | --- |
-| [**Bravura Militar**](https://github.com/Alex5762/bravura-militar-app) · [🌐 DEMO](https://bravura-militar-app.vercel.app) | Next.js 14 · TypeScript · Tailwind · Supabase | SaaS de concursos militares: engine de questões/simulados, caderno de erros, flashcards, TAF, RLS no Postgres | [![live](https://img.shields.io/website?style=flat-square&up_color=3fb950&down_color=cf222e&url=https://bravura-militar-app.vercel.app)](https://bravura-militar-app.vercel.app) ![top language](https://img.shields.io/github/languages/top/Alex5762/bravura-militar-app?style=flat-square&color=FFD23F) |
-| [**Academia Alunos CRUD**](https://github.com/Alex5762/academia-alunos-crud) | PHP · MySQL · PDO | Auth + RBAC, CSRF, auditoria append-only SHA-256, rate limit, CI em MySQL e MariaDB | ![top language](https://img.shields.io/github/languages/top/Alex5762/academia-alunos-crud?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/academia-alunos-crud?style=flat-square&color=3fb950) |
-| [**Análise de Dados — 2ª Guerra**](https://github.com/Alex5762/analise-dados-sgm) | Python · pandas · scikit-learn | ETL de 178 mil registros (dataset THOR), outliers via IQR, regressão logística | ![top language](https://img.shields.io/github/languages/top/Alex5762/analise-dados-sgm?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/analise-dados-sgm?style=flat-square&color=3fb950) |
-| [**Escola Vaga-Lume**](https://github.com/Alex5762/escola-vaga-lume) | Astro · HTML · CSS | Site institucional fictício, desenvolvido como projeto pessoal de estudos em interfaces, responsividade e acessibilidade | ![top language](https://img.shields.io/github/languages/top/Alex5762/escola-vaga-lume?style=flat-square&color=FFD23F) |
+| [**Bravura Militar**](https://github.com/Alex5762/bravura-militar-app) · [🌐 DEMO](https://bravura-militar-app.vercel.app) | Next.js 14 · TypeScript · Tailwind · Supabase | SaaS de concursos militares: engine de questões/simulados, caderno de erros, flashcards, TAF, RLS no Postgres | **Em desenvolvimento**<br>[![live](https://img.shields.io/website?style=flat-square&up_color=3fb950&down_color=cf222e&url=https://bravura-militar-app.vercel.app)](https://bravura-militar-app.vercel.app) ![top language](https://img.shields.io/github/languages/top/Alex5762/bravura-militar-app?style=flat-square&color=FFD23F)|
+| [**Academia Alunos CRUD**](https://github.com/Alex5762/academia-alunos-crud) | PHP · MySQL · PDO | Auth + RBAC, CSRF, auditoria append-only SHA-256, rate limit, CI em MySQL e MariaDB | **Em desenvolvimento**<br>![top language](https://img.shields.io/github/languages/top/Alex5762/academia-alunos-crud?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/academia-alunos-crud?style=flat-square&color=3fb950)|
+| [**Análise de Dados — 2ª Guerra**](https://github.com/Alex5762/analise-dados-sgm) | Python · pandas · scikit-learn | ETL de 178 mil registros (dataset THOR), outliers via IQR, regressão logística | **Em desenvolvimento**<br>![top language](https://img.shields.io/github/languages/top/Alex5762/analise-dados-sgm?style=flat-square&color=FFD23F) ![last commit](https://img.shields.io/github/last-commit/Alex5762/analise-dados-sgm?style=flat-square&color=3fb950)|
+| [**Escola Vaga-Lume**](https://github.com/Alex5762/escola-vaga-lume) | Astro · HTML · CSS | Site institucional fictício, desenvolvido como projeto pessoal de estudos em interfaces, responsividade e acessibilidade | **Em desenvolvimento**<br>![top language](https://img.shields.io/github/languages/top/Alex5762/escola-vaga-lume?style=flat-square&color=FFD23F)|
 
 <details>
-<summary><b>🔍 Aprofundar: Bravura Militar</b> — produto próprio, stack moderna</summary>
+<summary><b>🔍 Aprofundar: Bravura Militar</b> — produto próprio em desenvolvimento, stack moderna</summary>
 
 <br/>
 
@@ -47,7 +49,7 @@ Plataforma SaaS de preparação para concursos militares e de segurança públic
 </details>
 
 <details>
-<summary><b>🔍 Aprofundar: Academia Alunos CRUD</b> — back-end com segurança aplicada</summary>
+<summary><b>🔍 Aprofundar: Academia Alunos CRUD</b> — back-end em desenvolvimento com segurança aplicada</summary>
 
 <br/>
 
@@ -62,7 +64,7 @@ Sistema de gestão de academia com foco em **segurança de verdade**, não só t
 </details>
 
 <details>
-<summary><b>🔍 Aprofundar: Análise de Dados — 2ª Guerra (TCC)</b> — o lado dados/ciência</summary>
+<summary><b>🔍 Aprofundar: Análise de Dados — 2ª Guerra (TCC)</b> — projeto acadêmico em desenvolvimento</summary>
 
 <br/>
 
@@ -80,8 +82,8 @@ Pipeline completo de ciência de dados sobre o dataset oficial **THOR** (178 mil
 
 Trabalhos comerciais em desenvolvimento sob contrato ou vantagem competitiva própria. Código fechado, mas as decisões técnicas estão abertas para conversa em entrevista:
 
-- **Argus Black** — SaaS multi-tenant de atendimento por WhatsApp + CRM + IA (Next.js/TypeScript/Firebase). O projeto usa Next.js, TypeScript e Firebase; seu `package.json` também declara Sentry e o SDK do Mercado Pago. A engenharia inclui lint, typecheck, build, SAST, testes de regras do Firebase, auditorias de configuração e smoke tests.
-- **Fábrica SCK Spark** — infraestrutura reutilizável para sites profissionais: fundação compartilhada, geração isolada por cliente e QA técnico + visual governado. A regra da casa: reutilizar infraestrutura sem reutilizar identidade — cada site nasce com direção própria, nada de visual genérico. A [Escola Vaga-Lume](https://github.com/Alex5762/escola-vaga-lume) é um projeto pessoal de estudos em Astro, HTML, CSS e interfaces; não a apresento como entrega comercial da fábrica.
+- **Argus Black — em desenvolvimento**: SaaS multi-tenant de atendimento por WhatsApp + CRM + IA (Next.js/TypeScript/Firebase). O projeto usa Next.js, TypeScript e Firebase; seu `package.json` também declara Sentry e o SDK do Mercado Pago. A engenharia inclui lint, typecheck, build, SAST, testes de regras do Firebase, auditorias de configuração e smoke tests.
+- **Fábrica SCK Spark — em desenvolvimento**: infraestrutura reutilizável para sites profissionais: fundação compartilhada, geração isolada por cliente e QA técnico + visual governado. A regra da casa: reutilizar infraestrutura sem reutilizar identidade — cada site nasce com direção própria, nada de visual genérico. A [Escola Vaga-Lume](https://github.com/Alex5762/escola-vaga-lume) é um projeto pessoal de estudos em Astro, HTML, CSS e interfaces; não a apresento como entrega comercial da fábrica.
 
 ## 🛠️ Tecnologias
 

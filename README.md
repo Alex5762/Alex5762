@@ -4,19 +4,13 @@
 
 [![Aberto a oportunidades de estágio](assets/status-bar.svg)](assets/status-bar.svg)
 
-[📦 Projetos](#-projetos-em-destaque) · [🛠️ Stack técnica](#️-stack-técnica) · [🔒 Engenharia privada](#-engenharia-privada) · [⚙️ Processo](#️-como-eu-trabalho) · [🎓 Formação](#-formação) · [📫 Contato](#-contato)
-
 </div>
 
 ---
 
 ## 👋 Sobre
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas**, com o 3º semestre concluído, e desenvolvo aplicações web e produtos digitais.
-
-Tenho experiência prática com **TypeScript, Next.js, PHP e bancos de dados relacionais**, além de testes automatizados, CI e segurança de aplicações. Gosto de acompanhar o ciclo completo: entender o problema, modelar a solução, implementar, testar e documentar.
-
-Meu objetivo é construir software que seja **útil, seguro, testável e fácil de manter** — não apenas fazer uma tela funcionar.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** (3º semestre concluído) e desenvolvo aplicações web e produtos digitais. Tenho experiência prática com **TypeScript, Next.js, PHP, bancos de dados relacionais, testes automatizados, CI e segurança de aplicações**. Meu foco é entregar software **útil, seguro, testável e fácil de manter**.
 
 ---
 
@@ -27,7 +21,7 @@ Estes são os projetos públicos que melhor representam minha experiência atual
 | Projeto | Tecnologias | O que demonstra |
 | --- | --- | --- |
 | [**Bravura Militar**](https://github.com/Alex5762/bravura-militar-app) · [Demo](https://bravura-militar-app.vercel.app) | Next.js · TypeScript · Supabase · PostgreSQL | Desenvolvimento de produto SaaS, modelagem de dados, RLS, migrations e validação de funcionalidades |
-| [**FitControl — Academia Alunos CRUD**](https://github.com/Alex5762/academia-alunos-crud) | PHP · PDO · MySQL · MariaDB | Back-end, autenticação, RBAC, CSRF, auditoria com evidência de adulteração e CI |
+| [**FitControl — Academia Alunos CRUD**](https://github.com/Alex5762/academia-alunos-crud) | PHP · PDO · MySQL · MariaDB | Back-end, autenticação, RBAC, CSRF, auditoria append-only com encadeamento SHA-256 e CI |
 | [**Análise de Dados — 2ª Guerra**](https://github.com/Alex5762/analise-dados-sgm) | Python · pandas · scikit-learn | ETL, análise exploratória, tratamento de outliers e aplicação de machine learning |
 
 ### Detalhes dos projetos
